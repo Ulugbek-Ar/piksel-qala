@@ -1,38 +1,52 @@
 /**
- * Ritsar — yangi uslub (namuna)
- * Eski xarakter saqlanadi: ko'k rang, qilich, yaqin jang.
- * Effektlar yangi qahramonlar darajasida.
+ * Ritsar — yangi uslub
+ * Ko'k rang, qilich, yaqin jang saqlanadi.
+ * Effektlar yangi qahramonlar (Rohiba, Bo'ri) darajasida.
  */
 
-export const KNIGHT_NEW_THEME = {
-  accent: "#68cde4",
-  accentDark: "#287faf",
-  glow: "#c5e4ec",
-  trail: "rgba(104,205,228,0.85)",
-};
-
-/** Yangi hujum effektlari tavsifi */
-export const KNIGHT_ATTACK_FX = {
-  slash: {
-    color: "#68cde4",
+export const KNIGHT_NEW = {
+  theme: {
+    accent: "#68cde4",
+    accentDark: "#287faf",
     glow: "#c5e4ec",
-    particles: 8,
-    width: 3,
+    trail: "rgba(104,205,228,0.9)",
   },
-  circle: {
-    color: "#68cde4",
-    glow: "#ffffff",
-    radius: 48,
-    particles: 12,
-  },
-};
 
-/** Super (Ufq kesimi) yangi effektlari */
-export const KNIGHT_SUPER_FX = {
+  /** Oddiy hujum — qilich kesimi */
   slash: {
-    color: "#68cde4",
+    core: "#68cde4",
+    edge: "#ffffff",
+    glow: "#c5e4ec",
+    width: 4,
+    length: 28,
+    particles: 6,
+    particleLife: 0.25,
+  },
+
+  /** Kuchli aylana zarba */
+  circle: {
+    core: "#68cde4",
     glow: "#ffffff",
-    width: 6,
-    length: 120,
+    radius: 52,
+    thickness: 3,
+    particles: 14,
+    wave: true,
+  },
+
+  /** Super — Ufq kesimi */
+  super: {
+    slashColor: "#68cde4",
+    slashGlow: "#ffffff",
+    width: 7,
+    length: 140,
+    flash: "#c5e4ec",
+    afterimage: 3,
+  },
+
+  /** Dash izi */
+  dash: {
+    color: "rgba(104,205,228,0.7)",
+    particles: 8,
+    fade: 0.3,
   },
 };
