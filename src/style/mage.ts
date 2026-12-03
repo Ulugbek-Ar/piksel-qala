@@ -1,30 +1,48 @@
 /**
  * Sehrgar — yangi uslub
- * Eski xarakter: qizil-qora, shar, halqa, teleport.
+ * Qizil-qora, shar, halqa, teleport saqlanadi.
  */
 
-export const MAGE_NEW_THEME = {
-  accent: "#ff4d4d",
-  accentDark: "#c1121f",
-  glow: "#ffb3a0",
-  trail: "rgba(193,18,31,0.85)",
-};
-
-export const MAGE_ATTACK_FX = {
-  orb: {
-    color: "#ff4d4d",
+export const MAGE_NEW = {
+  theme: {
+    accent: "#ff4d4d",
+    accentDark: "#c1121f",
     glow: "#ffb3a0",
-    size: 6,
-    trail: true,
+    trail: "rgba(193,18,31,0.9)",
   },
+
+  /** Sehrli shar */
+  orb: {
+    core: "#ff4d4d",
+    glow: "#ffb3a0",
+    size: 7,
+    trailLength: 5,
+    pulse: true,
+  },
+
+  /** Atrofga halqa */
   ring: {
-    color: "#ff4d4d",
-    glow: "#ffffff",
-    radius: 40,
-    thickness: 3,
+    core: "#ff4d4d",
+    edge: "#ffffff",
+    radius: 46,
+    thickness: 4,
+    particles: 10,
+    expand: true,
   },
+
+  /** Teleport */
   teleport: {
     color: "#ff4d4d",
-    particles: 10,
+    glow: "#ffb3a0",
+    particles: 12,
+    flash: true,
+  },
+
+  /** Super — Meteor */
+  super: {
+    meteor: "#ff4d4d",
+    glow: "#ffffff",
+    impactRadius: 70,
+    particles: 20,
   },
 };
